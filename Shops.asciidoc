@@ -1,0 +1,12 @@
+The server offers shops in the /spawn area.
+These are:
+
+- Admin Shop (buy specific items)
+- Sell Shop (sell specific items)
+- Custom Item Shop (sells items related to the custom items)
+- Spawnegg Shop (sells spawneggs)
+- Auctionhouse (lets you put items up for auction or bid on other auctions)
+- Arena Shop (Coming soon)
+- Bank (planned)
+
+What you can buy there varies. The items and prices update regulary to reflect the server economy and not be to op. We try to achieve a player economy and the admin shop only if there is no other seller.
